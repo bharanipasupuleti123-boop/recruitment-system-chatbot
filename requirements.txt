@@ -1,0 +1,7 @@
+chromadb
+google-genai
+langchain-tavily
+langgraph
+pydantic
+python-dotenv
+sentence-transformers

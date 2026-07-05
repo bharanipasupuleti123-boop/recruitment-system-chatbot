@@ -1,0 +1,11 @@
+Name: Amit Verma
+Education: B.E. in Computer Science, Osmania University (2021)
+Skills: Python, FastAPI, SQL, PostgreSQL, REST APIs, Git, Docker, System Design, Problem Solving
+Experience:
+Software Engineer at AppDynamix (July 2021 - Present)
+- Built scalable microservices with FastAPI and Python, handling 100k daily active requests.
+- Wrote optimized database migrations and SQL scripts for high-throughput transactional databases.
+- Collaborated in a Git-based environment, resolving conflicts and managing release pipelines.
+Projects:
+- Multi-Tenant API Gateway: Built a custom API gateway supporting rate limiting and JWT authentication.
+- Analytics Aggregator: Developed a Python processing pipeline that aggregated database logs using SQL queries and generated daily performance reports, resolving data sync lag issues.

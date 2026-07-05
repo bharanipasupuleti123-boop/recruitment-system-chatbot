@@ -1,0 +1,12 @@
+Name: Muhammad Ali
+Education: B.Sc in Network Engineering, Osmania University (2021)
+Skills: Cisco IOS, Routing, Switching, Firewalls, Network Security, Linux, Wireshark, DNS, DHCP, Active Directory
+Experience:
+Network Administrator at NetSecure Solutions (September 2021 - Present)
+- Managed and configured enterprise routers, switches, and firewalls to ensure maximum network uptime.
+- Monitored network traffic patterns and troubleshot connectivity issues using tools like Wireshark.
+- Administered corporate Linux servers, running system patches and managing user access privileges.
+- Designed IP addressing schemes and configured DNS, DHCP, and Active Directory servers.
+Projects:
+- Office Network Upgrade: Redesigned and implemented the local network infrastructure for a branch office of 150 employees.
+- Security Audit: Conducted firewall rules audits and patched network security vulnerabilities across corporate server systems.

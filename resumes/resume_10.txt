@@ -1,0 +1,12 @@
+Name: Rohan Das
+Education: B.Sc in Statistics, Delhi University (2022)
+Skills: Python, SQL, Pandas, NumPy, Tableau, Git, Excel, Data Cleaning, Data Visualization, Matplotlib
+Experience:
+Data Analyst at InfoInsights Partners (July 2022 - Present)
+- Cleaned, transformed, and prepared large datasets using Python, Pandas, and NumPy for internal business analysis.
+- Wrote complex SQL queries to extract demographic and financial data from relational database systems.
+- Generated interactive reports and dashboards using Tableau to visualize key business performance metrics.
+- Tracked data analysis scripts and configuration files using Git.
+Projects:
+- Sales Performance Analysis: Built a Python pipeline that ingested CSV sales records and generated summary statistics.
+- Database Reporting: Created specialized SQL queries to automate monthly reporting tasks, reducing manual report compilation time by half.

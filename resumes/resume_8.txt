@@ -1,0 +1,12 @@
+Name: Karthik N
+Education: B.Tech in Information Technology, Osmania University (2022)
+Skills: React, JavaScript, HTML5, CSS3, Tailwind CSS, Git, Python, REST APIs, Figma
+Experience:
+Frontend Developer at PixelPerfect Solutions (June 2022 - Present)
+- Built highly interactive and responsive web user interfaces using React, JavaScript, and Tailwind CSS.
+- Integrated backend REST API endpoints into frontend components to display dynamic database records.
+- Version-controlled web assets and project code using Git, coordinating weekly features with designers.
+- Developed a few simple data processing functions in Python for secondary project requirements.
+Projects:
+- E-Commerce UI: Created a complete storefront UI with React, incorporating state management and search filters.
+- Weather Dashboard: Developed a responsive web dashboard that fetched weather information from a REST API and rendered it with custom charts.

@@ -1,0 +1,11 @@
+Name: Priya Patel
+Education: M.Tech in Information Technology, IIIT Hyderabad (2022)
+Skills: Python, Django, REST APIs, Git, SQL, MySQL, Redis, Algorithms, Problem Solving
+Experience:
+Associate Developer at FinTech Corp (September 2022 - Present)
+- Created secure payment processing REST APIs using Python and Django.
+- Managed and optimized relational databases with complex SQL queries, improving transaction efficiency.
+- Led Git repository management, implementing branching strategies and continuous integration pipelines.
+Projects:
+- Financial Ledger API: Developed a double-entry ledger REST API with robust security controls.
+- DB Migration Helper: Authored a custom Python script that automated SQL schema upgrades across production databases without downtime, demonstrating strong technical problem-solving capabilities.

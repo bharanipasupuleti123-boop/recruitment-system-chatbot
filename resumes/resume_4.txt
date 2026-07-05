@@ -1,0 +1,11 @@
+Name: Sneha Reddy
+Education: B.Tech in Information Technology, JNTU Hyderabad (2021)
+Skills: Python, Flask, SQL, Microsoft SQL Server, REST APIs, Git, Unit Testing, Problem Solving
+Experience:
+Backend Engineer at CloudScale (August 2021 - Present)
+- Designed and maintained microservices using Python and Flask, implementing clean REST API architectures.
+- Developed complex SQL queries and stored procedures to retrieve and manipulate large-scale enterprise data.
+- Controlled source code using Git, following Agile software development methodologies.
+Projects:
+- Inventory Management API: Created an inventory tracking REST API with real-time stock notifications.
+- API Performance Profiler: Created a python tool to trace REST API response times and pinpoint slow SQL database calls, leading to a 35% performance improvement.

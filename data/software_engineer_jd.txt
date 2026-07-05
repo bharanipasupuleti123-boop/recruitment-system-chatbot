@@ -1,0 +1,10 @@
+Role: Software Engineer (Mid-level)
+Experience Required: 2-4 years
+Skills: Python, SQL, REST APIs, Git, Problem Solving
+
+Responsibilities:
+- Write clean, maintainable, and efficient Python code.
+- Design, implement, and maintain RESTful API endpoints.
+- Write complex SQL queries, optimize database schemas, and manage database migrations.
+- Use Git for version control, code collaboration, and pull request reviews.
+- Troubleshoot, debug, and resolve technical issues in production and non-production environments.

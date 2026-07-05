@@ -1,0 +1,12 @@
+Name: Neha Sharma
+Education: B.Tech in Computer Science, JNTU Hyderabad (2021)
+Skills: Python, Selenium, SQL, Git, Manual Testing, Automated Testing, Postman, JIRA, Agile
+Experience:
+QA Automation Engineer at QualityAssured Labs (August 2021 - Present)
+- Wrote automated UI test scripts using Python and Selenium for web application regression testing.
+- Validated backend REST API responses using Postman, checking status codes, response times, and JSON payloads.
+- Queried test databases using SQL to verify data integrity and validate successful backend transaction entries.
+- Managed automated test repositories with Git, participating in code reviews to ensure script quality.
+Projects:
+- Test Automation Suite: Designed a custom test automation framework in Python, improving test execution speed.
+- API Verification Project: Created automated test suites in Postman that verified the input validations of user management REST APIs.

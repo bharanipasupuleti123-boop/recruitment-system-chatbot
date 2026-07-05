@@ -1,0 +1,11 @@
+Name: Vikram Singh
+Education: B.Tech in Computer Science, Vardhaman College of Engineering (2022)
+Skills: Python, SQL, REST APIs, Git, PostgreSQL, Docker, AWS, Debugging, Problem Solving
+Experience:
+Software Engineer at DataBridge Solutions (Jan 2023 - Present)
+- Developed robust backend systems using Python, Flask, and RESTful web services.
+- Maintained production PostgreSQL databases, writing efficient SQL queries and debugging slow execution plans.
+- Conducted regular deployment operations using Git workflows and Docker containers.
+Projects:
+- Real-time Notification System: Designed a REST API service using Flask and Redis to send user alerts.
+- Data Migration Pipeline: Solved a data import issue by writing a custom Python tool that cleaned and loaded 5 million legacy records into SQL Server.

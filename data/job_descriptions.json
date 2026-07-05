@@ -1,0 +1,16 @@
+[
+  {
+    "id": "JD_001",
+    "title": "Junior Python Developer",
+    "experience_required": "1-2 years",
+    "skills": ["Python", "Flask", "SQLite", "Git"],
+    "description": "We are looking for a Junior Python Developer to build API endpoints and manage SQLite databases."
+  },
+  {
+    "id": "JD_002",
+    "title": "Machine Learning Intern",
+    "experience_required": "0-1 years",
+    "skills": ["Python", "NumPy", "Pandas", "Scikit-Learn"],
+    "description": "Looking for a Machine Learning Intern to pre-process data and train basic regression models."
+  }
+]

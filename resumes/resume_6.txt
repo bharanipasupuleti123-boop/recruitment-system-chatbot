@@ -1,0 +1,11 @@
+Name: Anjali Gupta
+Education: B.Tech in Computer Science, Vardhaman College of Engineering (2024)
+Skills: Python, HTML, CSS, JavaScript, SQLite, Git, Bootstrap, Communication, Problem Solving
+Experience:
+Software Developer Intern at WebCraft Technologies (June 2024 - February 2025)
+- Assisted the development team in building simple frontend interfaces and connecting them to Python backends.
+- Wrote basic SQL scripts to query database tables and verify user registration data.
+- Participated in weekly stand-ups and used Git to push daily code updates to team repositories.
+Projects:
+- Student Directory Portal: Created a responsive web application using HTML, CSS, and Flask that displayed student profiles from an SQLite database.
+- Weather Notifier: Built a short Python script that connected to a public weather API and sent email alerts to users based on temperature conditions.

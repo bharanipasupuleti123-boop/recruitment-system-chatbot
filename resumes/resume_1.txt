@@ -1,0 +1,11 @@
+Name: Rahul Sharma
+Education: B.Tech in Computer Science, Vardhaman College of Engineering (2022)
+Skills: Python, SQL, REST APIs, Git, PostgreSQL, Flask, Linux, Problem Solving
+Experience: 
+Software Engineer at TechSolutions (June 2023 - Present)
+- Developed and maintained 15+ RESTful APIs using Python and Flask, reducing response times by 20%.
+- Designed database schemas and wrote optimized SQL queries for complex reporting dashboards.
+- Utilized Git for version control and actively participated in peer code reviews.
+Projects:
+- E-Commerce Backend: Designed the shopping cart service using Flask, integrated secure payments, and deployed using Docker.
+- Query Optimizer Tool: Built a CLI utility in Python that parses slow SQL queries and suggests indexing improvements, solving database performance bottlenecks.

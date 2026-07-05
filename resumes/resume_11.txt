@@ -1,0 +1,12 @@
+Name: David Miller
+Education: B.S. in Electrical Engineering, Purdue University (2019)
+Skills: C, C++, Embedded Systems, Microcontrollers, Git, RTOS, I2C, SPI, Debugging, Assembly Language
+Experience:
+Embedded Software Engineer at CircuitTech (June 2019 - Present)
+- Developed low-level firmware for microcontrollers using C and C++ in a real-time operating system environment.
+- Configured and debugged hardware communication protocols including I2C, SPI, and UART interfaces.
+- Managed source code versions and device driver updates using Git workflows.
+- Debugged physical hardware prototype boards using oscilloscopes and logic analyzers.
+Projects:
+- Smart Thermostat Firmware: Wrote the core control logic in C for an internet-connected domestic temperature controller.
+- Sensor Driver Development: Authored C drivers for a digital accelerometer module, successfully integrating it with a low-power microcontroller.

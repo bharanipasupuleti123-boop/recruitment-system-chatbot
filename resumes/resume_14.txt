@@ -1,0 +1,12 @@
+Name: Emily Watson
+Education: B.Des in Communication Design, National Institute of Design (2023)
+Skills: Figma, Adobe XD, Illustrator, UI Design, UX Research, Wireframing, Prototyping, HTML, CSS, User Journeys
+Experience:
+Junior UI/UX Designer at CreativePixels Studios (August 2023 - Present)
+- Conducted user research interviews to understand customer pain points and define target user personas.
+- Created wireframes, user flows, and high-fidelity mockups for web and mobile applications using Figma.
+- Developed interactive prototypes to conduct usability testing sessions with selected target users.
+- Collaborated closely with frontend developers to ensure visual design consistency during production deployments.
+Projects:
+- Travel App Design: Designed the user interface, brand assets, and journey maps for a mobile flight booking application.
+- Redesign Initiative: Redesigned the landing page of an e-commerce platform, improving checkout completion rates.

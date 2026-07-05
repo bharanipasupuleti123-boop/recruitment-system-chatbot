@@ -1,0 +1,12 @@
+Name: John Doe
+Education: B.S. in Computer Science, Arizona State University (2020)
+Skills: Java, Spring Boot, Python, SQL, Oracle DB, Git, REST APIs, Jenkins, Unix Shell scripting
+Experience:
+Software Engineer at Global Systems Corp (January 2021 - Present)
+- Engineered enterprise-grade web applications using Java, Spring Boot, and REST APIs.
+- Wrote and optimized complex SQL queries and PL/SQL blocks for large-scale Oracle databases.
+- Managed continuous integration builds and software releases using Git and Jenkins pipelines.
+- Wrote basic automation scripts in Python to run daily system health checks.
+Projects:
+- Customer Portal: Designed a high-availability REST API service for client onboarding with Java and Spring.
+- Automated Scripting Tool: Developed a set of Unix shell scripts that parsed application server logs to identify runtime exceptions, solving manual monitoring issues.

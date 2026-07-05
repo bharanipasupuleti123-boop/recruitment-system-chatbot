@@ -1,0 +1,12 @@
+Name: Arjun Mehta
+Education: B.Tech in Computer Science, JNTU Hyderabad (2022)
+Skills: Kotlin, Java, Android SDK, Jetpack Compose, Firebase, Git, SQLite, Retrofit, REST APIs, Android Studio
+Experience:
+Android App Developer at MobileTech Solutions (July 2022 - Present)
+- Developed and maintained native Android applications using Kotlin, Java, and Jetpack Compose.
+- Integrated third-party REST APIs using Retrofit to fetch and display dynamic mobile application data.
+- Handled offline data storage requirements locally using Room database and SQLite structures.
+- Used Git for source code version control and participated in mobile code reviews.
+Projects:
+- Fitness Tracker App: Built a native Android app that tracked daily steps and synced progress data with Firebase.
+- Task Manager Utility: Created a simple offline task management app using Room database and Kotlin.

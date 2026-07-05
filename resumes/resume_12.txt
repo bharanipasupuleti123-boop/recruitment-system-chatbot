@@ -1,0 +1,12 @@
+Name: Sarah Jenkins
+Education: B.A. in Communications, Boston University (2023)
+Skills: Content Writing, Social Media Marketing, SEO, Google Analytics, HTML, CSS, Copywriting, Canva
+Experience:
+Marketing Coordinator at CreativeMedia Agency (June 2023 - Present)
+- Wrote engaging blog posts, newsletter articles, and social media content for client brand accounts.
+- Monitored website visitor traffic and marketing campaign conversions using Google Analytics.
+- Optimized target web pages for search engines using keyword research and on-page optimization.
+- Made layout updates to client websites using basic HTML code and inline CSS styling.
+Projects:
+- Blog Growth Project: Wrote a series of search engine optimized articles, increasing monthly organic site visits.
+- Email Campaign Initiative: Created monthly HTML email newsletters and tracked click-through rates to improve newsletter engagement.
